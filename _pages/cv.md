@@ -18,7 +18,7 @@ Education
 - **MSc Software Engineering** <br>
   *University of Innsbruck* <br>
   03/2022 – 02/2025
-- **Erasmus Semester Abroad** <br>
+- **Erasmus+ Exchange Semester** <br>
   *Braude College of Engineering* <br>
   03/2023 – 06/2023
 - **BSc Information Systems and Management** <br>
