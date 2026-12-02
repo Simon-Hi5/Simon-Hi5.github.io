@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Navy gold skin
+   ========================================================================== */
+
+/* Colors */
+$navy: #1b2a38;
+$greige: #c2bdb8;
+$white: #fff;
+$warm-gold: #e6b86a;
+
+$background-color: $navy !default;
+$text-color: $greige !default;
+$muted-text-color: mix($navy, $greige, 15%) !default;
+$primary-color: $warm-gold !default;
+$border-color: mix($greige, $navy, 25%) !default;
+$code-background-color: mix(#000, $navy, 15%) !default;
+$code-background-color-dark: mix(#000, $navy, 25%) !default;
+$form-background-color: mix(#000, $navy, 15%) !default;
+$footer-background-color: mix(#000, $navy, 30%) !default;
+$link-color: $warm-gold !default;
+$link-color-hover: $white !default;
+$link-color-visited: mix($greige, $warm-gold, 25%) !default;
+$masthead-link-color: $white !default;
+$masthead-link-color-hover: $warm-gold !default;
+$navicon-link-color-hover: mix(#000, $navy, 30%) !default;
+$focus-color: $warm-gold !default;
+$active-color: mix($navy, $warm-gold, 75%) !default;
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.author__name,
+.site-title,
+html .page__title a {
+  color: $white;
+}
+
+.author__urls.social-icons i,
+.author__urls.social-icons .svg-inline--fa,
+.page__footer-follow .social-icons i,
+.page__footer-follow .social-icons .svg-inline--fa {
+  color: $warm-gold;
+}
+
+.pagination li a.current,
+.pagination li a.current.disabled,
+.toc .nav__title {
+  color: $navy;
+}
+
+.ais-search-box .ais-search-box--input {
+  background-color: $form-background-color;
+}
+
+/* Add breathing room between the masthead and page content. */
+#main {
+  padding-top: 2em;
+}
