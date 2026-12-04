@@ -12,7 +12,7 @@ Here you'll find an overview of my education and professional experience.
 Education
 ---
 
-- **PhD** <br>
+- **PhD Computer Science** <br>
   *University of Stuttgart* <br>
   03/2025 – present
 - **University Certificate in Scientific Practice and Management** <br>

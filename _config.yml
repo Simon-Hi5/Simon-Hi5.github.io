@@ -172,6 +172,7 @@ exclude:
   - assets/js/vendor
   - Capfile
   - CHANGELOG
+  - COLOR_THEME.md
   - config
   - Gemfile
   - Gruntfile.js
