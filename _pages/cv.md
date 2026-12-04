@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "CV"
+description: "CV of Simon Hirner: education, work experience, and skills in machine learning, software engineering, and data science."
 permalink: /cv/
 author_profile: true
 redirect_from:

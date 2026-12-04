@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "About Me"
+description: "Simon Hirner is a PhD candidate at the University of Stuttgart and BMW Group, researching machine learning for failure detection and localization in automotive software logs."
 permalink: /
 author_profile: true
 redirect_from:
