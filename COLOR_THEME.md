@@ -14,5 +14,6 @@ The website uses the custom Minimal Mistakes skin `navy_gold`. The palette match
 - Skin definition: [`_sass/minimal-mistakes/skins/_navy_gold.scss`](_sass/minimal-mistakes/skins/_navy_gold.scss)
 - Skin selection: `minimal_mistakes_skin: "navy_gold"` in [`_config.yml`](_config.yml)
 - Banner image: [`assets/images/banner.png`](assets/images/banner.png), used for social media link previews
+- Favicon: [`assets/favicon/favicon.svg`](assets/favicon/favicon.svg), a white "SH" monogram on navy with a small greige-to-gold log line; the PNG and ICO files in the same folder are exports of it
 
 To adjust the theme, change the color variables at the top of the skin file. Restart `bundle exec jekyll serve` after editing `_config.yml`.

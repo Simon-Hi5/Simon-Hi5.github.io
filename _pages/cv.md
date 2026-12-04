@@ -15,13 +15,13 @@ Education
 - **PhD Computer Science** <br>
   *University of Stuttgart* <br>
   03/2025 – present
-- **University Certificate in Scientific Practice and Management** <br>
+- **University Certificate Scientific Practice and Management** <br>
   *Landshut University of Applied Sciences* <br>
   03/2025 – present
 - **MSc Software Engineering** <br>
   *University of Innsbruck* <br>
   03/2022 – 02/2025
-- **Erasmus+ Exchange Semester in Software Engineering** <br>
+- **Erasmus Exchange Semester Software Engineering** <br>
   *Braude College of Engineering Karmiel* <br>
   03/2023 – 06/2023
 - **BSc Information Systems and Management** <br>
